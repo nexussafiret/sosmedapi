@@ -1,0 +1,6 @@
+node_modules
+.env
+.vercel
+*.zip
+npm-debug.log
+deploy.bat
